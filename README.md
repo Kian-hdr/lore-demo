@@ -16,7 +16,7 @@
 
 </div>
 
-L.O.R.E. studies how to compose programs from typed operations, use memory at the right level of detail, and test the resulting executables. It is an independent research project by **Kian Konrad**. The proposed architecture turns a plain-English request into a typed program graph, generates instructions, and returns a binary with evidence from an independent test run.
+L.O.R.E. studies how to compose programs from typed operations, use adaptive-resolution memory, and test the resulting executables. It is an independent research project by **Kian Konrad**. The proposed architecture turns a plain-English request into a typed program graph, generates instructions, and returns a binary with evidence from an independent test run.
 
 The research program investigates verified task completion, end-to-end latency, and compute per correct result. It connects a defined architecture, explicit evaluation criteria, and an executable control. The next experiments evaluate learned graph and instruction generation against matched baselines.
 
@@ -210,9 +210,11 @@ The graph gives the system explicit boundaries to check before execution. It als
 
 For larger tasks, the proposal is to freeze interfaces before refining independent branches. The project would compare serial refinement, batching branches on one model, and distributing branches across workers. Another experiment would test whether bounded feedback about stack, locals, memory, or failed properties improves instruction generation. These choices need measured comparisons. [Detailed architecture](docs/Architecture.md)
 
-## Memory across levels of detail
+<a name="memory-across-levels-of-detail"></a>
 
-L.O.R.E.'s memory direction combines reusable numeric codes, exact values, and recoverable evidence. A controller would choose the resolution needed by the current task. The learned target is reasoning over code embeddings, with text decoding available for inspection.
+## Adaptive-resolution memory
+
+Adaptive-resolution memory combines storage at several levels of detail with retrieval that adapts to the task. A broad question can use a short summary. A decision that depends on an exact value can retrieve the typed fact and follow its evidence links. The learned research target is reasoning over code embeddings, with text decoding available for inspection.
 
 ```mermaid
 flowchart TD

@@ -1,12 +1,12 @@
-# Hierarchical memory
+# Adaptive-resolution memory
 
-The memory proposal gives L.O.R.E. a persistent store with several levels of detail. A query would use the coarsest representation that preserves the information it needs, with exact values and evidence available through refinement links.
+Adaptive-resolution memory combines variable-resolution memory for storage with adaptive context resolution for retrieval. A query would use the coarsest representation that preserves the information it needs, with exact values and evidence available through refinement links.
 
 [Try the offline memory demo](../demo/memory.html). It uses synthetic fixtures, numeric codes and deterministic rules to make the contract inspectable.
 
 ## Preserve detail when writing
 
-Write-time preservation and read-time selection have different jobs. Future questions are unknown when a memory arrives. Exact values, exceptions, provenance and recoverable detail must survive even when the store also adds a coarse abstraction.
+Variable-resolution memory stores records at different levels of detail. Future questions are unknown when a memory arrives. Exact values, exceptions, provenance and recoverable detail must survive even when the store also adds a coarse abstraction.
 
 ```mermaid
 flowchart TD
@@ -27,6 +27,8 @@ flowchart TD
 The codebook defines what a code means. Entity references and literal fields allow new episodes to combine existing concepts with new values. Each episode does not require a newly trained vocabulary item. Schema and codebook versions prevent an old ID from silently acquiring a new meaning.
 
 ## Select resolution when reading
+
+Adaptive context resolution selects what to retrieve for a particular question and resource budget.
 
 ```mermaid
 flowchart TD

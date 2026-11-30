@@ -12,7 +12,7 @@ flowchart TD
     Q --> C
     C -->|Contract sufficiently defined| N["Concept planner sketches the program<br/>Subsystems, interfaces and behaviors"]
     N --> G["Refine and check the typed program graph"]
-    M["Hierarchical memory<br/>Selected codes and exact values"] --> G
+    M["Adaptive-resolution memory<br/>Selected codes and exact values"] --> G
     G --> I["Instruction head predicts<br/>opcodes and operands"]
     I --> B["Deterministic encoder packages fresh Wasm"]
     B --> V["Validate module and execute independent checks"]

@@ -125,6 +125,6 @@ The state-feedback experiment would compare a generator with and without compact
 
 [System architecture](Architecture.md) · [Research plan](Research_Plan.md) · [Technical disclosure](Access.md) · [Overview](../README.md)
 
-## 7. Hierarchical memory
+## 7. Adaptive-resolution memory
 
 A memory controller selects coarse or fine codes for the question, preserves exact values and follows evidence links. The demonstration uses deterministic numeric operations. The learned research target would reason directly over code embeddings. [Visual memory design](Memory.md) · [Run the memory demo](../demo/memory.html)
